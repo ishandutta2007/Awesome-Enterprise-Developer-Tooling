@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Developer Tools (Ontology SDK, Code Workspaces & DevOps)](https://palantir.com)**  
-
-  Enterprise developer suite providing type-safe Python/TypeScript Ontology SDKs (OSDK), containerized VS Code/Jupyter workspaces, automated CI/CD checks, and Marketplace packaging.
-
-
-
-- **[Databricks Developer Tools (Asset Bundles, CLI & VS Code Extension)](https://databricks.com)**  
-
-  Software engineering toolkit for lakehouse projects enabling Infrastructure-as-Code bundle deployments, local IDE execution via Databricks Connect, and automated CI/CD testing.
-
-
-
-- **[GitHub (Enterprise & GitHub Copilot)](https://github.com)**  
-
-  World's leading cloud source-code hosting, pull-request collaboration, GitHub Actions CI/CD, Advanced Security scanning, and AI-assisted software development platform.
-
-
-
-- **[GitLab (Dedicated & Ultimate)](https://gitlab.com)**  
-
-  Comprehensive DevSecOps platform uniting Git repositories, built-in CI/CD pipelines, container registries, vulnerability scanning, and agile planning in a single application.
-
-
-
-- **[Cursor](https://cursor.com)**  
-
-  AI-native code editor built on VS Code featuring whole-codebase indexing, multi-file Composer edits, predictive Tab autocomplete, and autonomous background coding agents.
-
-
-
-- **[Postman](https://postman.com)**  
-
-  Collaborative API platform for designing, mocking, testing, documenting, and monitoring REST, GraphQL, gRPC, and WebSocket APIs across enterprise engineering teams.
-
-
-
-- **[HashiCorp Terraform & HCP Terraform](https://terraform.io)**  
-
-  Industry-standard Infrastructure-as-Code platform managing cloud, edge, and SaaS resources declaratively with state locking, policy-as-code (Sentinel), and private module registries.
-
-
-
-- **[Pulumi Cloud](https://pulumi.com)**  
-
-  Modern Infrastructure-as-Code platform empowering engineers to define, deploy, and govern cloud infrastructure using general-purpose languages (TypeScript, Python, Go, C#, Java, YAML).
-
-
-
-- **[Docker (Docker Desktop, Docker Hub & Docker Scout)](https://docker.com)**  
-
-  Ubiquitous container development workflow suite providing local container runtimes, multi-arch image builds (`Buildx`), trusted registries, and software supply-chain security insights.
-
-
-
-- **[Linear](https://linear.app)**  
-
-  High-velocity issue tracking, sprint planning, and product roadmap platform engineered for software teams with keyboard-first workflows and tight GitHub/GitLab/Sentry integrations.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Developer Tools (Ontology SDK, Code Workspaces & DevOps)](https://palantir.com)** | Enterprise developer suite providing type-safe Python/TypeScript Ontology SDKs (OSDK), containerized VS Code/Jupyter workspaces, automated CI/CD checks, and Marketplace packaging. | ~$10,000–$50,000+/mo (enterprise commitments; AWS Marketplace benchmarks ~$50,000/unit/mo) | **Developer Tier (Free forever):** Up to 5 users, 1 Organization workspace, ~50–60 Ontology object types, GA apps only, and strict LLM TPM/RPM rate limits. |
+| **[Databricks Developer Tools (Asset Bundles, CLI & VS Code Extension)](https://databricks.com)** | Software engineering toolkit for lakehouse projects enabling Infrastructure-as-Code bundle deployments, local IDE execution via Databricks Connect, and automated CI/CD testing. | $0.07/DBU (AI/ML), $0.15/DBU (Jobs Classic), $0.22/DBU (SQL Classic), $0.40/DBU (All-Purpose) | **Free Edition (Free forever, non-commercial):** Serverless compute only, 1 `2X-Small` SQL warehouse, 5 concurrent job tasks, 1 active Lakeflow pipeline, 3 apps (24h auto-shutdown), daily fair-usage quota. **Free Trial:** 14 days (up to $400 credits). |
+| **[GitHub (Enterprise & GitHub Copilot)](https://github.com)** | World's leading cloud source-code hosting, pull-request collaboration, GitHub Actions CI/CD, Advanced Security scanning, and AI-assisted software development platform. | **Platform:** $4/user/mo (Team), $21/user/mo (Enterprise). **Copilot:** $10/mo (Pro), $19/user/mo (Business) | **Platform Free (Forever):** Unlimited public/private repos, 2,000 CI/CD Action mins/mo, 500 MB Packages storage. **Copilot Free:** ~2,000 code completions & 50 chat requests/mo. |
+| **[GitLab (Dedicated & Ultimate)](https://gitlab.com)** | Comprehensive DevSecOps platform uniting Git repositories, built-in CI/CD pipelines, container registries, vulnerability scanning, and agile planning in a single application. | $29/user/mo (Premium, billed annually) | **Free Tier (Forever):** Max 5 users per top-level group (SaaS), 400 CI/CD compute mins/mo, 10 GiB storage per project, basic SAST & container scanning. |
+| **[Cursor](https://cursor.com)** | AI-native code editor built on VS Code featuring whole-codebase indexing, multi-file Composer edits, predictive Tab autocomplete, and autonomous background coding agents. | $8/mo (Plus) / $20/mo (Legacy Pro) / $30/mo (Premium) | **Hobby (Free forever):** Limited native-model (Grok/Composer) Agent & Chat quota, ~2,000 code completions/mo, no third-party frontier models (Claude/GPT) or BYOK. |
+| **[Postman](https://postman.com)** | Collaborative API platform for designing, mocking, testing, documenting, and monitoring REST, GraphQL, gRPC, and WebSocket APIs across enterprise engineering teams. | $9/mo (Solo, billed annually); $19/user/mo (Team, billed annually) | **Free Tier (Forever):** 1 user only, 100 AI credits/mo, 1,000 API monitoring requests/mo, 5 integrations, unlimited collection runs & mock servers. |
+| **[HashiCorp Terraform & HCP Terraform](https://terraform.io)** | Industry-standard Infrastructure-as-Code platform managing cloud, edge, and SaaS resources declaratively with state locking, policy-as-code (Sentinel), and private module registries. | ~$0.10/resource/mo (Essentials); ~$0.47/resource/mo (Standard) | **Free Tier (Forever):** Up to 500 managed resources, unlimited users, 1 concurrent run, remote state, VCS integration, SSO, and Sentinel/OPA policy-as-code. |
+| **[Pulumi Cloud](https://pulumi.com)** | Modern Infrastructure-as-Code platform empowering engineers to define, deploy, and govern cloud infrastructure using general-purpose languages (TypeScript, Python, Go, C#, Java, YAML). | $40/mo (Essentials, includes unlimited users & 500 managed resources) | **Free Tier (Forever):** 1 user only, 500 workflow/deployment mins/mo, 1 delivery pipeline, unlimited projects/stacks/update history (no webhooks, OIDC, or Neo AI). |
+| **[Docker (Docker Desktop, Docker Hub & Docker Scout)](https://docker.com)** | Ubiquitous container development workflow suite providing local container runtimes, multi-arch image builds (`Buildx`), trusted registries, and software supply-chain security insights. | $9/mo (Pro, billed annually); $15/user/mo (Team, billed annually) | **Personal (Free forever):** 1 user, <250 employees & <$10M revenue for commercial Desktop use, 100 Hub pulls/hr, 1 private repo, 1 Docker Scout repo. |
+| **[Linear](https://linear.app)** | High-velocity issue tracking, sprint planning, and product roadmap platform engineered for software teams with keyboard-first workflows and tight GitHub/GitLab/Sentry integrations. | $10/user/mo (Basic, billed annually); $16/user/mo (Business, billed annually) | **Free Tier (Forever):** Unlimited members, max 2 teams, hard cap of 250 non-archived issues, 10 MB file upload limit. |
 
 
 
