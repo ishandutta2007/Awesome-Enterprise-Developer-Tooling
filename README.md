@@ -61,7 +61,7 @@ The global **Enterprise Developer Tools** market is valued at approximately **$7
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
 - **[OpenHands (`All-Hands-AI/OpenHands`)](https://github.com/All-Hands-AI/OpenHands)** [![GitHub Repo stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social&color=white)](https://github.com/All-Hands-AI/OpenHands/stargazers)  
   Open-source autonomous AI software engineering agent platform capable of modifying code, running commands, browsing, and resolving complex GitHub issues.
