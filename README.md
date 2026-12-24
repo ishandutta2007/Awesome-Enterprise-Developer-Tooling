@@ -134,6 +134,18 @@ The global **Enterprise Developer Tools** market is valued at approximately **$7
 
 ---
 
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Developer Tooling**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to show your support and help others discover it.
+- 🍴 **Fork** it to customize or contribute new tools.
+- 📢 **Share** it with your team, colleagues, and developer community.
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance and updates.
+
+---
+
 ## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Developer-Tooling&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Developer-Tooling&type=date&legend=top-left)
